@@ -5,7 +5,271 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rockvalley Resort - Rooms from ₹2800 | Book Now</title>
     <meta name="description" content="Rockvalley Resort Rooms: Deluxe ₹2800, Valley Deluxe ₹3900, Family Suite ₹5000+. Water park + adventure. 2hrs from Bangalore. Book now!">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/aja<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HARI's Compose 2 - Custom MP3 Player</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background-color: #121214;
+      color: #ffffff;
+    }
+
+    .player-card {
+      width: 360px;
+      padding: 24px;
+      border-radius: 16px;
+      background: #1e1e24;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .track-info {
+      text-align: center;
+    }
+
+    .track-title {
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .track-artist {
+      font-size: 0.85rem;
+      color: #a0a0ab;
+    }
+
+    /* Cover Art Wrapper & Styling */
+    .cover-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+    }
+
+    .cover-art {
+      width: 140px;
+      height: 140px;
+      border-radius: 12px;
+      object-fit: cover;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    /* Progress & Time Styling */
+    .progress-container {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .time-display {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.75rem;
+      color: #a0a0ab;
+    }
+
+    .slider {
+      width: 100%;
+      height: 6px;
+      border-radius: 3px;
+      background: #32323d;
+      appearance: none;
+      outline: none;
+      cursor: pointer;
+    }
+
+    .slider::-webkit-slider-thumb {
+      appearance: none;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #00d2ff;
+      cursor: pointer;
+      transition: transform 0.1s ease;
+    }
+
+    .slider::-webkit-slider-thumb:hover {
+      transform: scale(1.2);
+    }
+
+    /* Controls Layout */
+    .controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 8px;
+    }
+
+    .btn {
+      background: none;
+      border: none;
+      color: #ffffff;
+      font-size: 1.2rem;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: color 0.2s, transform 0.1s;
+    }
+
+    .btn:hover {
+      color: #00d2ff;
+    }
+
+    .btn:active {
+      transform: scale(0.95);
+    }
+
+    .btn-main {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: #00d2ff;
+      color: #121214;
+      font-size: 1.1rem;
+    }
+
+    .btn-main:hover {
+      background: #33dcff;
+      color: #121214;
+    }
+
+    /* Volume Container */
+    .volume-container {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .volume-slider {
+      width: 80px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="player-card">
+    <div class="track-info">
+      <div class="track-title">HARI's compose 2</div>
+      <div class="track-artist">karuppu OST</div>
+    </div>
+
+    <!-- Centered Medium Image -->
+    <div class="cover-container">
+      <img src="file:///C:/Users/hari/Downloads/images%20(2).jfif" alt="Album Art" class="cover-art">
+    </div>
+  
+
+    <!-- Hidden Native Audio Element -->
+    <audio id="audio" src="file:///C:/Users/hari/Downloads/FINAL%20(1).mp3" preload="metadata"></audio>
+      
+
+    <!-- Progress & Timeline -->
+    <div class="progress-container">
+      <input type="range" id="progress" class="slider" value="0" min="0" max="100">
+      <div class="time-display">
+        <span id="current-time">0:00</span>
+        <span id="duration">0:00</span>
+      </div>
+    </div>
+
+    <!-- Playback Controls -->
+    <div class="controls">
+      <!-- Volume Control -->
+      <div class="volume-container">
+        <span style="font-size: 0.9rem;">🔊</span>
+        <input type="range" id="volume" class="slider volume-slider" min="0" max="1" step="0.05" value="0.8">
+      </div>
+
+      <!-- Play/Pause Button -->
+      <button class="btn btn-main" id="play-btn" title="Play/Pause">▶</button>
+
+      <!-- Download Button -->
+      <a class="btn" id="download-btn" href="file:///C:/Users/hari/Downloads/FINAL%20(1).mp3" download="FINAL (1).mp3" title="Download MP3">⬇</a>
+    </div>
+    <h4>marchipokunda review ivvu vadhinamma😄</h4>
+  </div>
+
+  <script>
+    const audio = document.getElementById('audio');
+    const playBtn = document.getElementById('play-btn');
+    const progress = document.getElementById('progress');
+    const currentTimeEl = document.getElementById('current-time');
+    const durationEl = document.getElementById('duration');
+    const volume = document.getElementById('volume');
+
+    // Toggle Play / Pause
+    playBtn.addEventListener('click', () => {
+      if (audio.paused) {
+        audio.play();
+        playBtn.textContent = '❚❚';
+      } else {
+        audio.pause();
+        playBtn.textContent = '▶';
+      }
+    });
+
+    // Format Seconds to MM:SS
+    function formatTime(seconds) {
+      if (isNaN(seconds)) return '0:00';
+      const min = Math.floor(seconds / 60);
+      const sec = Math.floor(seconds % 60);
+      return `${min}:${sec < 10 ? '0' : ''}${sec}`;
+    }
+
+    // Update Progress Bar & Current Time
+    audio.addEventListener('timeupdate', () => {
+      if (audio.duration) {
+        progress.value = (audio.currentTime / audio.duration) * 100;
+        currentTimeEl.textContent = formatTime(audio.currentTime);
+      }
+    });
+
+    // Display Duration Once Metadata Loads
+    audio.addEventListener('loadedmetadata', () => {
+      durationEl.textContent = formatTime(audio.duration);
+    });
+
+    // Seek Timeline on Slider Input
+    progress.addEventListener('input', () => {
+      if (audio.duration) {
+        audio.currentTime = (progress.value / 100) * audio.duration;
+      }
+    });
+
+    // Volume Adjustment
+    volume.addEventListener('input', (e) => {
+      audio.volume = e.target.value;
+    });
+
+    // Reset Play Button on Audio End
+    audio.addEventListener('ended', () => {
+      playBtn.textContent = '▶';
+      progress.value = 0;
+    });
+  </script>
+
+</body>
+</html>
+x/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
         /* [ALL EXISTING CSS REMAINS SAME + NEW ROOM TABLE STYLES] */
